@@ -1,0 +1,62 @@
+.nav {
+  width: 29.125rem;
+  height: 1.125rem;
+  top: 4.5625rem;
+  left: 40rem;
+  opacity: 0.0625rem;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between; /* Pushes logo and links apart */
+  align-items: center;
+  padding: 1.5rem 2rem;
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.5rem; /* Space between each link */
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #3b82f6; /* Use the primary color from Figma */
+}
+
+
+.register{
+  width: 126;
+height: 53;
+top: 56px;
+left: 1156px;
+opacity: 1;
+border-radius: 87px;
+border-width: 2px;
+padding-top: 16px;
+padding-right: 32px;
+padding-bottom: 16px;
+padding-left: 32px;
+}
+
+.logo {
+  width: 124;
+height: 28;
+top: 69px;
+left: 141px;
+opacity: 1;
+font-family: Raleway;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+background: #C4C4C4;
+}

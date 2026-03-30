@@ -1,0 +1,73 @@
+* {
+width: 1440;
+height: 5308;
+opacity: 1;
+background: #040F28;
+
+}
+
+:root {
+  --primary-color: #3b82f6;
+  --text-dark: #1f2937;
+}
+
+body {
+  /* Resets body text back to 1.6rem (16px) */
+  font-size: 1.6rem;
+  line-height: 1.5rem;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+h1 {
+  font-size: 3.2rem; /* Exactly 32px */
+  margin-bottom: 2rem; /* 20px */
+}
+
+
+/* Mobile-First: Single Column */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Takes up the full width */
+  gap: 2rem; /* Space between cards in rem */
+  padding: 2rem;
+}
+
+/* Desktop: 3 Columns */
+@media (min-width: 64rem) {
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+    gap: 3.2rem; /* Usually more space on desktop */
+    max-width: 120rem; /* Keeps it from stretching too wide */
+    margin: 0 auto;
+  }
+}
+
+/* Default styles for Mobile */
+.container {
+  display: flex;
+  flex-direction: column; /* Stack elements vertically */
+}
+
+/* For Tablet and Desktop */
+@media (min-width: 48rem) {
+  .container {
+    flex-direction: row; /* Switch to side-by-side */
+  }
+}
+
+.btn-primary {
+  width: 7.875rem;
+  height: 3.3125rem;
+  opacity: 0.0625rem;
+  top: 3.5rem;
+  left: 72.25rem;
+  border-radius: 5.4375rem;
+  padding-top: 1rem;
+  padding-right: 2rem;
+  padding-bottom: 1rem;
+  padding-left: 2rem;
+  border-width: 0.125rem;
+  border: 0.125rem solid;
+  background: #fc3867;
+}
